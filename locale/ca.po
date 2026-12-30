@@ -73,3 +73,11 @@ msgstr "Càlcul tarifa transportista"
 msgctxt "view:carrier.formula_price_list:"
 msgid "Carrier Formula Price Lists"
 msgstr "Càlculs tarifa transportista"
+
+msgctxt "model:carrier.formula_price_list,string:"
+msgid "Carrier Formula Price List"
+msgstr "Tarifa del transportista amb fórmula"
+
+msgctxt "model:ir.message,text:invalid_fromula"
+msgid "Invalid formula \"%(formula)s\" in price list line \"%(line)s\"."
+msgstr "La fórmula \"%(formula)s\" de la línia de tarifa \"%(line)s\" no és vàlida."
